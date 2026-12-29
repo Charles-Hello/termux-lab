@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_new_session">新建会话</string>
+    <string name="action_new_session_failsafe">安全会话</string>
+    <string name="title_rename_session">修改会话名称</string>
+    <string name="action_rename_session_confirm">保存</string>
+    <string name="title_create_named_session">新建命名会话</string>
+    <string name="action_create_named_session_confirm">创建</string>
+    <string name="action_toggle_soft_keyboard">键盘</string>
+    <string name="action_select_url">选择链接</string>
+    <string name="action_share_transcript">分享终端记录</string>
+    <string name="action_share_selected_text">分享所选文字</string>
+    <string name="action_reset_terminal">重置终端</string>
+    <string name="msg_terminal_reset">终端已重置</string>
+    <string name="action_kill_process">结束进程 (%d)</string>
+    <string name="title_confirm_kill_process">结束此会话？</string>
+    <string name="action_style_terminal">外观</string>
+    <string name="action_toggle_keep_screen_on">保持屏幕常亮</string>
+    <string name="action_open_help">帮助</string>
+    <string name="action_open_settings">设置</string>
+    <string name="notification_action_exit">退出</string>
+    <string name="notification_action_wake_lock">保持运行</string>
+    <string name="notification_action_wake_unlock">释放唤醒锁</string>
+    <string name="title_activity_termux_settings">Termux Lab 设置</string>
+</resources>

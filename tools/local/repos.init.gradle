@@ -1,0 +1,14 @@
+allprojects {
+    buildscript.repositories {
+        clear()
+        ['google', 'central', 'jitpack'].each { path ->
+            maven { url = uri("http://127.0.0.1:18744/${path}/"); allowInsecureProtocol = true }
+        }
+    }
+    afterEvaluate {
+        repositories.clear()
+        ['google', 'central', 'jitpack'].each { path ->
+            repositories.maven { url = uri("http://127.0.0.1:18744/${path}/"); allowInsecureProtocol = true }
+        }
+    }
+}

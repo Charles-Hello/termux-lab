@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.local.termux.tests">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="28" />
+    <application android:label="Termux Lab UI checks" android:debuggable="true" />
+    <instrumentation android:name="io.github.local.termux.tests.LabUi" android:targetPackage="io.github.local.termux" />
+    <instrumentation android:name="io.github.local.termux.tests.CodexSmoke" android:targetPackage="io.github.local.termux" />
+</manifest>

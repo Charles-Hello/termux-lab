@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lab_open_keyboard">打开键盘</string>
+    <string name="lab_new_session">新建会话</string>
+    <string name="lab_sessions_ball">会话</string>
+    <string name="lab_switch_session">切换会话（可拖动）</string>
+    <string name="lab_sessions_title">切换会话</string>
+    <string name="lab_session_label">会话 %1$d</string>
+    <string name="lab_session_finished">已结束</string>
+</resources>
